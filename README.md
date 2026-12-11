@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm James America Jr 👋
 
-<!--
-**JamesAmericaDev/JamesAmericaDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CompTIA A+ Certified IT Technician building a career in IT support — help desk, desktop support, and service desk roles.
 
-Here are some ideas to get you started:
+## About me
+- 🎓 B.S. in Computer Science (Software Engineering), Southern New Hampshire University — in progress, expected Dec 2029
+- 📜 CompTIA A+ certified; Google IT Support Certificate coursework completed Dec 2026 through Merit America
+- 💼 Client Services & Logistics Coordinator at Coosemans Atlanta — 95% customer satisfaction, bilingual (English/Spanish) client support
+- 📍 Riverdale, GA — open to on-site, hybrid, and remote IT support roles in the Atlanta area
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Support:** Technical Support · Troubleshooting · Help Desk · Ticketing · Customer Service
+- **Systems:** Windows · Linux · macOS · Microsoft 365
+- **Networking:** DNS · Networking fundamentals
+- **Programming:** Python · JavaScript · SQL
+
+## Currently
+- Applying for IT Support Specialist, Help Desk Technician, Desktop Support Technician, and Service Desk Analyst roles
+- Studying software engineering at SNHU and building hands-on IT support projects
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/jamesamerica
