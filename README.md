@@ -6,6 +6,7 @@ CompTIA A+ Certified IT Technician building a career in IT support — help desk
 - 🎓 B.S. in Computer Science (Software Engineering), Southern New Hampshire University — in progress, expected Dec 2029
 - 📜 CompTIA A+ certified; Google IT Support Certificate coursework completed Dec 2026 through Merit America
 - 📜 Accelerate Your Job Search with AI Certificate (Google, Dec 2026)
+- 🛡️ Mastercard Cybersecurity Virtual Job Simulation (Forage) — completed Dec 2026
 - 💼 Client Services & Logistics Coordinator at Coosemans Atlanta — 95% customer satisfaction, bilingual (English/Spanish) client support
 - 📍 Riverdale, GA — open to on-site, hybrid, and remote IT support roles in the Atlanta area
 
